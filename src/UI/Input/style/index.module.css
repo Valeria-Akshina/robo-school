@@ -1,0 +1,45 @@
+.form-container {
+    width: 500px;
+    height: 64px;
+}
+
+.form-input {
+    width: 500px;
+    height: 64px;
+
+    border-radius: 5px;
+    border: none;
+    background-color: #F6F6F6;
+
+    font-family: 'Arial', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+
+    color: #282944;
+    padding: 0 20px;
+    
+    outline: none;
+    margin-bottom: 22px;
+}
+
+.form-input::placeholder {
+    color: #282944;
+}
+
+.submit-button {
+    width: 500px;
+    height: 64px;
+
+    border-radius: 5px;
+    border: none;
+    background-color: #282944;
+
+    font-family: 'Arial', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+
+    color: #141024;
+
+    cursor: pointer;
+}

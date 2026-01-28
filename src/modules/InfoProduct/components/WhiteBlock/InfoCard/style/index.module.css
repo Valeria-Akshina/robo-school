@@ -1,0 +1,19 @@
+.InfoCardBlock {
+    display: flex;
+    flex-direction: column;
+}
+
+.InfoCardBlockNum {
+    font-family: 'Jost';
+    font-weight: 600;
+
+    color: #D52027;
+
+    font-size: 70px;
+}
+
+.InfoCardBlockText{
+    font-size: 18px;
+
+    color: #141024B2;
+}

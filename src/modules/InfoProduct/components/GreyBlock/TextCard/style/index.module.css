@@ -1,0 +1,16 @@
+.textCard {
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.textCardH {
+    color: #141024;
+    font-size: 24px;
+}
+
+.textCardS {
+    color: #141024B2;
+    font-size: 18px;
+}
